@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: closing-drafts-and-pending
+expected_outcome: |
+  说清本人写下的使命和愿景可以作为初稿，其他内容留待讨论；不改写本人原话；不再追问价值观。

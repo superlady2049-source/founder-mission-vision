@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quote-a-two-arrangements
+expected_outcome: |
+  沿原话承接，不把「两种安排都占上午」复述成只能选其一或二选一，不补写情绪。

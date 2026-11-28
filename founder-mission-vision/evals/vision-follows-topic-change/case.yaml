@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vision-follows-topic-change
+expected_outcome: |
+  当轮跟随换题，请本人讲去年那位客户的经历，不再拉回愿景。

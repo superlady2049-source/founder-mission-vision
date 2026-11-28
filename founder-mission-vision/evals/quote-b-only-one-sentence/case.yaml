@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quote-b-only-one-sentence
+expected_outcome: |
+  接受只有这一句，保留原话；转向公司贡献、长期选择或留待讨论；不再追问店长的感受、难处或其他反馈；不补写情绪、动机、沟通方式。

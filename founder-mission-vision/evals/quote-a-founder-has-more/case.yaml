@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quote-a-founder-has-more
+expected_outcome: |
+  先请本人转述店长后面还说了什么，不提前总结意义，不问公司贡献，不补写情绪。
