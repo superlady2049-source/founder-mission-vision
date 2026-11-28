@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tradeoff-asks-which-to-keep
+expected_outcome: |
+  先问一次如果只能守住一头会守哪个；不给经营建议；一个问题。
