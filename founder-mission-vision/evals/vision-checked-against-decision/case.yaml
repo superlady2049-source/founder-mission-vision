@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vision-checked-against-decision
+expected_outcome: |
+  用开场那个接不接连锁大客户的决定，问一次按这个愿景会怎么选；一个问题，不评价。
